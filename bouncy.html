@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bouncy Button</title>
+
+    <style>
+      .bouncy-button {
+        padding: 15px 30px;
+        font-size: 18px;
+        background-color: #007bff;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: transform 0.2s ease;
+      }
+
+      .bouncy-button:hover {
+        animation: bounce 0.6s;
+      }
+
+      @keyframes bounce {
+        0% {
+          transform: translateY(0);
+        }
+
+        30% {
+          transform: translateY(-10px);
+        }
+
+        50% {
+          transform: translateY(5px);
+        }
+
+        70% {
+          transform: translateY(-5px);
+        }
+
+        100% {
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <button class="bouncy-button">Bouncy</button>
+  </body>
+</html>
